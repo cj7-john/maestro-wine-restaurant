@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+  <title>Maestro Club — Menu</title>
+  <!-- PWA Meta -->
+  <meta name="theme-color" content="#0f0f0f"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="Maestro Club"/>
+  <link rel="manifest" href="../manifest.json"/>
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png"/>
+  <link rel="icon" type="image/png" sizes="16x16" href="../icons/favicon-16.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../css/base.css"/>
+  <link rel="stylesheet" href="../css/menu.css"/>
+  <link rel="stylesheet" href="../css/pwa.css"/>
+</head>
+<body>
+<div id="app">
+  <main class="page">
+
+    <!-- ── Page Header ────────────────────────────────────── -->
+    <header class="page-header">
+      <span class="section-label">Culinary Journey</span>
+      <h1 class="section-title serif">Our Menu</h1>
+      <p class="subtitle italic">Seasonal ingredients, classical technique, timeless artistry.</p>
+    </header>
+
+    <!-- ── Tab Bar ────────────────────────────────────────── -->
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="switchTab(this,'tab-starters')">Starters</button>
+      <button class="tab-btn"        onclick="switchTab(this,'tab-mains')">Mains</button>
+      <button class="tab-btn"        onclick="switchTab(this,'tab-desserts')">Desserts</button>
+      <button class="tab-btn"        onclick="switchTab(this,'tab-wine')">Wine</button>
+    </div>
+
+    <!-- ── Starters ───────────────────────────────────────── -->
+    <div class="tab-panel active" id="tab-starters">
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=300&q=80" alt="Salmon Tartare"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Salmon Tartare</span>
+            <span class="menu-item__price">R 185</span>
+          </div>
+          <p class="menu-item__desc">Avocado, citrus gel, Oscietra caviar, crisp tuile</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=300&q=80" alt="Foie Gras"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Foie Gras Torchon</span>
+            <span class="menu-item__price">R 220</span>
+          </div>
+          <p class="menu-item__desc">Toasted brioche, apricot chutney, black truffle shavings</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=300&q=80" alt="Burrata"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Burrata Caprese</span>
+            <span class="menu-item__price">R 165</span>
+          </div>
+          <p class="menu-item__desc">Heirloom tomato, aged balsamic, basil oil, fleur de sel</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=300&q=80" alt="Oysters"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Oysters Maestro</span>
+            <span class="menu-item__price">R 195</span>
+          </div>
+          <p class="menu-item__desc">Six Knysna oysters, champagne mignonette, lemon granita</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Mains ──────────────────────────────────────────── -->
+    <div class="tab-panel" id="tab-mains">
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&q=80" alt="Wagyu"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Wagyu Beef Tenderloin</span>
+            <span class="menu-item__price">R 680</span>
+          </div>
+          <p class="menu-item__desc">Truffle jus, potato gratin, roasted bone marrow, asparagus</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=300&q=80" alt="Kingklip"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Pan-Seared Kingklip</span>
+            <span class="menu-item__price">R 420</span>
+          </div>
+          <p class="menu-item__desc">Saffron velouté, samphire, crispy capers, lemon butter</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1432139509613-5c4255815697?w=300&q=80" alt="Duck"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Duck Confit</span>
+            <span class="menu-item__price">R 385</span>
+          </div>
+          <p class="menu-item__desc">Morello cherry reduction, dauphinoise potato, wilted spinach</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=300&q=80" alt="Lamb"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Lamb Rack Proven&ccedil;al</span>
+            <span class="menu-item__price">R 520</span>
+          </div>
+          <p class="menu-item__desc">Herb crust, Ni&ccedil;oise vegetables, rosemary jus, mint oil</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Desserts ───────────────────────────────────────── -->
+    <div class="tab-panel" id="tab-desserts">
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300&q=80" alt="Soufflé"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Valrhona Chocolate Souffl&eacute;</span>
+            <span class="menu-item__price">R 165</span>
+          </div>
+          <p class="menu-item__desc">Salted caramel, vanilla bean ice cream, cocoa tuile</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=300&q=80" alt="Crème Brûlée"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Cr&egrave;me Br&ucirc;l&eacute;e</span>
+            <span class="menu-item__price">R 140</span>
+          </div>
+          <p class="menu-item__desc">Lavender infusion, fresh seasonal berries, shortbread</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&q=80" alt="Mille-Feuille"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Mille-Feuille</span>
+            <span class="menu-item__price">R 175</span>
+          </div>
+          <p class="menu-item__desc">Champagne pastry cream, edible gold leaf, raspberry coulis</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=300&q=80" alt="Tarte Tatin"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Tarte Tatin</span>
+            <span class="menu-item__price">R 155</span>
+          </div>
+          <p class="menu-item__desc">Caramelised Granny Smith, cr&egrave;me fra&icirc;che, candied walnuts</p>
+          <button class="menu-item__add">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Wine ───────────────────────────────────────────── -->
+    <div class="tab-panel" id="tab-wine">
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=300&q=80" alt="Château Margaux"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Ch&acirc;teau Margaux 2015</span>
+            <span class="menu-item__price">R 4 800</span>
+          </div>
+          <p class="menu-item__desc">Bordeaux, Grand Cru Class&eacute; &middot; Deep garnet, cassis, cedar</p>
+          <button class="menu-item__add">+ Select</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1568213816046-0a15c73d6f50?w=300&q=80" alt="Leeu Passant"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Leeu Passant 2019</span>
+            <span class="menu-item__price">R 1 200</span>
+          </div>
+          <p class="menu-item__desc">Franschhoek, White blend &middot; Citrus blossom, stone fruit</p>
+          <button class="menu-item__add">+ Select</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=300&q=80" alt="Dom Pérignon"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Dom P&eacute;rignon 2013</span>
+            <span class="menu-item__price">R 6 500</span>
+          </div>
+          <p class="menu-item__desc">Champagne, Blanc de Blancs &middot; Brioche, white peach, minerality</p>
+          <button class="menu-item__add">+ Select</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img class="menu-item__thumb" src="https://images.unsplash.com/photo-1568213816046-0a15c73d6f50?w=300&q=80" alt="Kanonkop"/>
+        <div class="menu-item__info">
+          <div class="menu-item__top">
+            <span class="menu-item__name serif">Kanonkop Paul Sauer</span>
+            <span class="menu-item__price">R 980</span>
+          </div>
+          <p class="menu-item__desc">Stellenbosch, Bordeaux blend &middot; Plum, tobacco, dark spice</p>
+          <button class="menu-item__add">+ Select</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── Bottom Navigation ──────────────────────────────── -->
+  <nav class="bottom-nav">
+    <a class="nav-btn" id="nav-home" href="index.html">
+      <span class="nav-icon">&#8962;</span>
+      <span class="nav-label">Home</span>
+    </a>
+    <a class="nav-btn" id="nav-locations" href="locations.html">
+      <span class="nav-icon">&#9678;</span>
+      <span class="nav-label">Locations</span>
+    </a>
+    <a class="nav-btn" id="nav-menu" href="menu.html">
+      <span class="nav-icon">&#10022;</span>
+      <span class="nav-label">Menu</span>
+    </a>
+    <a class="nav-btn" id="nav-booking" href="booking.html">
+      <span class="nav-icon">&#9672;</span>
+      <span class="nav-label">Book</span>
+    </a>
+    <a class="nav-btn" id="nav-about" href="about.html">
+      <span class="nav-icon">&#10087;</span>
+      <span class="nav-label">About</span>
+    </a>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+</div>
+<script src="../js/nav.js"></script>
+<script src="../js/menu.js"></script>
+</body>
+</html>

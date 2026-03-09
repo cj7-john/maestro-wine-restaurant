@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+  <title>Maestro Club — Offline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Cormorant+Garamond:ital,wght@1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0f0f0f;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Jost', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      padding: 32px;
+      text-align: center;
+    }
+    .card {
+      max-width: 340px;
+      width: 100%;
+    }
+    .icon {
+      font-size: 56px;
+      margin-bottom: 28px;
+      display: block;
+      opacity: 0.6;
+    }
+    .label {
+      font-size: 10px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: #d4af37;
+      font-weight: 500;
+      margin-bottom: 16px;
+      display: block;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      font-weight: 600;
+      color: #f5f5dc;
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    p {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 18px;
+      font-weight: 300;
+      color: rgba(245,245,220,0.5);
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #d4af37, transparent);
+      margin: 0 auto 36px;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #d4af37, #b8942e);
+      color: #0f0f0f;
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 16px 40px;
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 8px 28px rgba(212,175,55,0.3);
+      transition: transform 0.2s;
+    }
+    .btn:active { transform: scale(0.97); }
+    .contact {
+      margin-top: 32px;
+      font-size: 12px;
+      color: rgba(245,245,220,0.25);
+      letter-spacing: 0.5px;
+    }
+    .contact a {
+      color: rgba(212,175,55,0.5);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="icon">&#127863;</span>
+    <span class="label">No Connection</span>
+    <h1>You're Offline</h1>
+    <div class="divider"></div>
+    <p>It seems you've stepped away from the signal. Please check your connection and try again.</p>
+    <a class="btn" href="index.html" onclick="window.location.reload()">&#10022; Try Again</a>
+    <p class="contact">
+      Reservations: <a href="tel:+27815779533">+27 81 577 9533</a>
+    </p>
+  </div>
+</body>
+</html>

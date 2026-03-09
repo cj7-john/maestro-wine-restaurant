@@ -1,0 +1,260 @@
+/*
+ * ═══════════════════════════════════════════════════════════
+ *   MAESTRO CLUB — base.css
+ *   Shared variables, reset, typography, buttons,
+ *   bottom navigation, toast — used on every page
+ * ═══════════════════════════════════════════════════════════
+ */
+
+/* ── CSS Variables ───────────────────────────────────────── */
+:root {
+  --gold:        #d4af37;
+  --gold-light:  #f0d060;
+  --gold-dark:   #b8942e;
+  --gold-dim:    rgba(212, 175, 55, 0.6);
+  --gold-faint:  rgba(212, 175, 55, 0.12);
+  --gold-glow:   rgba(212, 175, 55, 0.3);
+
+  --dark:        #0f0f0f;
+  --dark2:       #1a1a1a;
+  --dark3:       #242424;
+
+  --beige:       #f5f5dc;
+  --beige-dim:   rgba(245, 245, 220, 0.65);
+  --beige-faint: rgba(245, 245, 220, 0.3);
+
+  --font-serif:     'Playfair Display', serif;
+  --font-italic:    'Cormorant Garamond', serif;
+  --font-body:      'Jost', sans-serif;
+
+  --radius-sm:   8px;
+  --radius-md:   14px;
+  --radius-lg:   20px;
+
+  --shadow-gold: 0 8px 32px rgba(212, 175, 55, 0.28);
+  --shadow-card: 0 16px 48px rgba(0, 0, 0, 0.5);
+}
+
+/* ── Reset ───────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── App Shell ───────────────────────────────────────────── */
+#app {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100vh;
+  background: var(--dark);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ── Page Wrapper ────────────────────────────────────────── */
+.page {
+  min-height: 100vh;
+  padding-bottom: 84px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  animation: pageIn 0.35s ease;
+}
+
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Utility Classes ─────────────────────────────────────── */
+.serif    { font-family: var(--font-serif); }
+.italic   { font-family: var(--font-italic); }
+
+.section-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 4.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--beige);
+  line-height: 1.15;
+  margin-bottom: 28px;
+}
+
+.gold-divider {
+  width: 48px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin: 0 auto 28px;
+}
+
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 8px 0 32px;
+}
+.ornament-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212,175,55,0.3), transparent);
+}
+.ornament-gem { color: var(--gold); font-size: 12px; opacity: 0.8; }
+
+/* ── Page Header ─────────────────────────────────────────── */
+.page-header {
+  padding: 56px 24px 28px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.08);
+}
+.page-header .section-title { margin-bottom: 0; }
+.page-header .subtitle {
+  font-family: var(--font-italic);
+  font-style: italic;
+  font-size: 17px;
+  font-weight: 300;
+  color: rgba(245, 245, 220, 0.5);
+  margin-top: 8px;
+  line-height: 1.55;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn-gold {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  color: var(--dark);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  padding: 17px 38px;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  box-shadow: 0 8px 32px var(--gold-glow);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 44px rgba(212, 175, 55, 0.45);
+}
+.btn-gold:active { transform: translateY(0); }
+
+.btn-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: transparent;
+  color: var(--gold);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 14px 28px;
+  border: 1px solid var(--gold-dim);
+  border-radius: 2px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.25s, border-color 0.25s;
+}
+.btn-outline:hover {
+  background: rgba(212, 175, 55, 0.07);
+  border-color: var(--gold);
+}
+
+/* ── Bottom Navigation ───────────────────────────────────── */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  background: rgba(10, 10, 10, 0.97);
+  border-top: 1px solid rgba(212, 175, 55, 0.13);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0 18px;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  z-index: 100;
+}
+
+.nav-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+.nav-icon  { font-size: 20px; line-height: 1; transition: transform 0.2s; }
+.nav-label {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: var(--font-body);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-btn.active .nav-icon  { transform: scale(1.18); }
+.nav-btn.active .nav-label { color: var(--gold); }
+.nav-btn:not(.active) .nav-icon  { opacity: 0.3; }
+.nav-btn:not(.active) .nav-label { color: rgba(245, 245, 220, 0.28); }
+
+/* ── Toast ───────────────────────────────────────────────── */
+.toast {
+  position: fixed;
+  bottom: 96px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  color: var(--dark);
+  padding: 14px 30px;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  z-index: 200;
+  box-shadow: 0 10px 40px rgba(212, 175, 55, 0.4);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s;
+  white-space: nowrap;
+}
+.toast.show { opacity: 1; }
+
+/* ── Scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar { width: 0; height: 0; }

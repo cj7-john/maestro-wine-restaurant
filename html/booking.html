@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+  <title>Maestro Club — Book a Table</title>
+  <!-- PWA Meta -->
+  <meta name="theme-color" content="#0f0f0f"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="Maestro Club"/>
+  <link rel="manifest" href="../manifest.json"/>
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png"/>
+  <link rel="icon" type="image/png" sizes="16x16" href="../icons/favicon-16.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../css/base.css"/>
+  <link rel="stylesheet" href="../css/booking.css"/>
+  <link rel="stylesheet" href="../css/pwa.css"/>
+</head>
+<body>
+<div id="app">
+  <main class="page">
+
+    <!-- ── Page Header ────────────────────────────────────── -->
+    <header class="page-header">
+      <span class="section-label">Reserve Your Table</span>
+      <h1 class="section-title serif">Booking</h1>
+      <p class="subtitle italic">Reserve your table for an unforgettable experience</p>
+    </header>
+
+    <!-- ── Reservation Form ───────────────────────────────── -->
+    <div class="booking-form">
+
+      <div class="form-group">
+        <label class="form-label" for="f-name">Full Name</label>
+        <input class="form-input" id="f-name" type="text" placeholder="Your full name" autocomplete="name"/>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="f-phone">Phone Number</label>
+        <input class="form-input" id="f-phone" type="tel" placeholder="+27 00 000 0000" autocomplete="tel"/>
+      </div>
+
+      <div class="form-group--row">
+        <div class="form-group">
+          <label class="form-label" for="f-date">Date</label>
+          <input class="form-input" id="f-date" type="date"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="f-time">Time</label>
+          <input class="form-input" id="f-time" type="time"/>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="f-guests">Number of Guests</label>
+        <select class="form-input" id="f-guests">
+          <option value="">Select guests</option>
+          <option value="1">1 Guest</option>
+          <option value="2">2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+          <option value="5">5 Guests</option>
+          <option value="6">6 Guests</option>
+          <option value="7">7 Guests</option>
+          <option value="8">8 Guests</option>
+          <option value="9+">9+ Guests (Private Event)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="f-location">Location</label>
+        <select class="form-input" id="f-location">
+          <option value="">Select location</option>
+          <option value="umhlanga">Umhlanga, Durban</option>
+          <option value="ballito">Ballito</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="f-requests">Special Requests</label>
+        <textarea class="form-input" id="f-requests"
+          placeholder="Dietary requirements, special occasions, seating preferences..."></textarea>
+      </div>
+
+      <p class="booking-note">
+        &#10022; Reservations are held for 15 minutes &nbsp;&middot;&nbsp;
+        Cancellations must be made 24 hours in advance &nbsp;&middot;&nbsp;
+        A deposit may be required for groups of 6+
+      </p>
+
+      <button class="btn-gold" onclick="submitBooking()">&#10022; Confirm Reservation</button>
+
+      <div class="booking-confirm-banner" id="confirm-banner">
+        <p italic>Your table awaits. We look forward to welcoming you to Maestro Club.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── Bottom Navigation ──────────────────────────────── -->
+  <nav class="bottom-nav">
+    <a class="nav-btn" id="nav-home" href="index.html">
+      <span class="nav-icon">&#8962;</span>
+      <span class="nav-label">Home</span>
+    </a>
+    <a class="nav-btn" id="nav-locations" href="locations.html">
+      <span class="nav-icon">&#9678;</span>
+      <span class="nav-label">Locations</span>
+    </a>
+    <a class="nav-btn" id="nav-menu" href="menu.html">
+      <span class="nav-icon">&#10022;</span>
+      <span class="nav-label">Menu</span>
+    </a>
+    <a class="nav-btn" id="nav-booking" href="booking.html">
+      <span class="nav-icon">&#9672;</span>
+      <span class="nav-label">Book</span>
+    </a>
+    <a class="nav-btn" id="nav-about" href="about.html">
+      <span class="nav-icon">&#10087;</span>
+      <span class="nav-label">About</span>
+    </a>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+</div>
+<script src="../js/nav.js"></script>
+<script src="../js/booking.js"></script>
+</body>
+</html>
